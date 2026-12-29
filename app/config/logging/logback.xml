@@ -5,6 +5,7 @@
     <include file="${aspectran.basePath:-app}/config/logging/included/logback-scheduler.xml"/>
     <include file="${aspectran.basePath:-app}/config/logging/included/logback-accesslog.xml"/>
 
-    <logger name="com.example.todo" level="debug"/>
+    <logger name="com.aspectran.aspectow.demo.todos" level="debug"/>
+    <logger name="com.aspectran.aspectow.demo.todos.db.mapper" level="error"/>
 
 </configuration>

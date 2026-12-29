@@ -13,6 +13,7 @@
             <entry name="username">%{classpath:com/aspectran/aspectow/demo/todos/db/todos.db-h2.properties^username}</entry>
             <entry name="password">%{classpath:com/aspectran/aspectow/demo/todos/db/todos.db-h2.properties^password}</entry>
         </property>
+        <property name="queryMonitorEnabled" valueType="boolean">true</property>
     </bean>
 
 </aspectran>
