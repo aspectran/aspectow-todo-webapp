@@ -13,6 +13,23 @@ system: {
         jboss.threads.eqe.statistics.active-count: true
     }
 }
+logging: {
+    console: false
+    profiles: {
+        dev: {
+            level: {
+                com.aspectran: debug
+            }
+        }
+        prod: {
+            console: false
+            level: {
+                root: info
+                com.aspectran: info
+            }
+        }
+    }
+}
 context: {
     name: root
     rules: [
